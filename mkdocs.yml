@@ -1,0 +1,51 @@
+# MKDOCS navigation structure and configuration
+---
+site_name: SRv6 Labs
+docs_dir: docs
+site_dir: _html
+repo_url: https://github.com/bgplab/srv6
+edit_uri: blob/main/docs
+site_url: https://srv6.bgplabs.net/
+site_description: Hands-on SRv6 labs using virtual devices
+site_author: Ivan Pepelnjak, ipSpace.net AG
+extra:
+  toc_sidebar: False
+  nav:
+    'Overview': ''
+    'About': '99-about'
+  min_extra_toc: 2
+  llmstxt:
+    intro: |
+      Hands-on Segment Routing over IPv6 (SRv6) lab exercises built with netlab
+      (https://netlab.tools/). Every page is available as Markdown (the URLs listed below).
+      For the moment, the home page links to the sample SRv6 lab topologies in the
+      SRv6 examples GitHub repository (https://github.com/ipspace/srv6-examples).
+  other:
+    'BGP': 'https://bgplabs.net/'
+    'IS-IS': 'https://isis.bgplabs.net/'
+    'EVPN/VXLAN': 'https://evpn.bgplabs.net/'
+    'SR-MPLS': 'https://sr-mpls.bgplabs.net/'
+copyright: (C) 2026 Ivan Pepelnjak (ipSpace.net AG)
+plugins:
+- search
+- include_dir_to_nav
+hooks:
+- _mkdocs_theme/hooks/llmstxt.py
+nav:
+- Overview: index.md
+- About: 99-about.md
+
+markdown_extensions:
+- footnotes
+- abbr
+- def_list
+- admonition
+- attr_list
+- sane_lists
+- smarty
+- nl2br
+
+theme:
+  name: mkdocs
+  custom_dir: _mkdocs_theme
+  navigation_depth: 3

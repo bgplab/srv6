@@ -1,0 +1,7 @@
+#
+# Python library requirements for SRv6 labs content development
+#
+mkdocs
+mkdocs-include-dir-to-nav
+pre-commit
+yamllint
