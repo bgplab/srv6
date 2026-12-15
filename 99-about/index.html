@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="How the Open-Source SRv6 Configuration Labs project started, and how to contribute.">
+        <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
+        <link rel="canonical" href="https://srv6.bgplabs.net/99-about/">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+  <title>About &#171; SRv6 Labs</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+      <link rel="alternate" type="text/markdown" href="https://srv6.bgplabs.net/99-about.md">
+</head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">SRv6 Labs</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Overview</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">About</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href=".." class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" class="nav-link disabled">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3">
+<div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+  <div class="navbar-header">
+      <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+          <span class="fa fa-angle-down"></span>
+      </button>
+  </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  <div class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
+    <ul class="nav flex-column">
+      <li class="nav-item">
+        
+        <a href="https://srv6.bgplabs.net/" class="nav-link">Overview</a>
+        
+      
+      <ul class="nav flex-column">
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://srv6.bgplabs.net/99-about" class="nav-link">About</a>
+        
+      
+      
+      </ul>
+      
+    </ul>
+  </div>
+  
+  
+  <div class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
+    <ul class="nav flex-column">
+      <li class="nav-item"><a>Other Open-Source Labs</a></li>
+      
+      <ul class="nav flex-column">
+      
+      <li class="nav-item">
+        
+        <a href="https://bgplabs.net/" class="nav-link">BGP</a>
+        
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://isis.bgplabs.net/" class="nav-link">IS-IS</a>
+        
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://evpn.bgplabs.net/" class="nav-link">EVPN/VXLAN</a>
+        
+      
+      
+      <li class="nav-item">
+        
+        <a href="https://sr-mpls.bgplabs.net/" class="nav-link">SR-MPLS</a>
+        
+      
+      </ul>
+      
+    </ul>
+  </div>
+  
+  
+  <div class="navbar-collapse card bg-secondary" style="margin-bottom: 1em;">
+    <ul class="nav flex-column">
+      <li class="nav-item">
+        <a href="https://github.com/bgplab/srv6/blob/main/docs/99-about.md" class="nav-link">
+          <i class="fa-brands fa-github"></i> View on GitHub
+        </a>
+      </li>
+    </ul>
+  </div>
+  
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="about-the-project">About the Project</h1>
+<p>With the growing number of SRv6 implementations that <em>netlab</em> supports, I created a <a href="https://blog.ipspace.net/2026/10/srv6-examples/">set of sample SRv6 lab topologies</a> to help you get started exploring the SRv6 world. Since I&rsquo;d already done <a href="https://bgplabs.net/">BGP</a>, <a href="https://isis.bgplabs.net/">IS-IS</a>, <a href="https://evpn.bgplabs.net/">EVPN/VXLAN</a>, and <a href="https://sr-mpls.bgplabs.net/">SR-MPLS</a> labs, SRv6 seemed like the obvious next step; welcome to the <a href="https://srv6.bgplabs.net/">Open-Source SRv6 Configuration Labs</a> project.</p>
+<p>For the moment, the website contains only pointers to the relevant materials; eventually, I&rsquo;ll turn these topologies into proper lab exercises. Stay tuned ;)</p>
+<p>The project uses <em><a href="https://netlab.tools">netlab</a></em><sup id="fnref:HT"><a class="footnote-ref" href="#fn:HT">1</a></sup> to set up the labs. You can use <a href="https://netlab.tools/module/srv6/#platform-support">whatever networking devices</a> you wish to work on, and if they happen to be supported by <em>netlab</em>, you&rsquo;ll get lab topology and basic device configuration for each lab set up in seconds<sup id="fnref:XR"><a class="footnote-ref" href="#fn:XR">2</a></sup>.</p>
+<p>You&rsquo;ll find the lab topology files in a <a href="https://github.com/ipspace/srv6-examples/tree/main">GitHub repository</a>.</p>
+<p>Finally, complex network technologies tend to be fun<sup id="fnref:ON"><a class="footnote-ref" href="#fn:ON">3</a></sup>, and there&rsquo;s always another nook to explore. If I missed one, please <a href="https://github.com/bgplab/srv6/issues">open an issue</a> or a <a href="https://github.com/bgplab/srv6/discussions">discussion</a>, or (even better) become a contributor and submit a PR.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:HT">
+<p>When you happen to have a Hammer of Thor handy, everything looks like a nail waiting to be hit ;)&#160;<a class="footnote-backref" href="#fnref:HT" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:XR">
+<p>Unless you love using resource hogs like IOS XR or some Junos variants.&#160;<a class="footnote-backref" href="#fnref:XR" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:ON">
+<p>Or not, depending on where you&rsquo;re standing ;)&#160;<a class="footnote-backref" href="#fnref:ON" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+<hr>
+    <p>(C) 2026 Ivan Pepelnjak (ipSpace.net AG)</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

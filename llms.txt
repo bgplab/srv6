@@ -1,0 +1,13 @@
+# SRv6 Labs
+
+> Hands-on SRv6 labs using virtual devices
+
+Hands-on Segment Routing over IPv6 (SRv6) lab exercises built with netlab
+(https://netlab.tools/). Every page is available as Markdown (the URLs listed below).
+For the moment, the home page links to the sample SRv6 lab topologies in the
+SRv6 examples GitHub repository (https://github.com/ipspace/srv6-examples).
+
+## Overview
+
+- [Overview](https://srv6.bgplabs.net/index.md): Hands-on SRv6 lab topologies built with netlab: SRv6 with IS-IS, LLA-only links, multivendor SRv6, and IPv4, IPv6, and L3VPN services over an SRv6 core.
+- [About](https://srv6.bgplabs.net/99-about.md): How the Open-Source SRv6 Configuration Labs project started, and how to contribute.
